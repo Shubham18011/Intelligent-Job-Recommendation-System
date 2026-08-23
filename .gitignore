@@ -1,0 +1,19 @@
+# Virtual environment  
+venv/  
+__pycache__/  
+
+# Model files (if they are large)  
+models/*.pkl  
+
+# Dataset & output files  
+*.csv  
+*.pdf  
+
+# Jupyter Notebook checkpoints  
+.ipynb_checkpoints/  
+
+# Environment variables  
+.env  
+
+# Node.js static files (if using npm for frontend)  
+node_modules/  
